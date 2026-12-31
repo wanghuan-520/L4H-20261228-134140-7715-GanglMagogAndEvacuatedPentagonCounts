@@ -1,0 +1,3 @@
+'GanglWidthTwo.one_step_round_trip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GanglWidthTwo.scan_round_trip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GanglWidthTwo.forwardB_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -14,3 +14,7 @@ LEAN_PATH="$work:$LEAN_PATH" leanchecker WidthOne
 ```
 
 The verified target SHA-256 is `dcbfdd34c16e4f9dd21c5a2222530697de48e3b3bbe993b55d7eb0d22b352733`. The proof reports the standard axioms `propext`, `Classical.choice` and `Quot.sound`. The general-width proposition remains open. Original contributions are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Local inverse in width two
+
+`WidthTwo.lean` proves that the corrected inverse of the Biane–Cheballah block step restores both columns under the stated local hypotheses. The proof includes the descending and ascending endpoint scans, preservation of smaller inversion positions and monotonicity of the modified second column. The whole iteration and the width-two frozen cardinality equality remain to be verified. [Public correction and finite examples](https://github.com/lean4human/L4H-20261228-134140-7715-GanglMagogAndEvacuatedPentagonCounts/issues/2#issuecomment-8204728921) · [Replay result](width-two-replay.log)
